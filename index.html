@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Análisis de nicho · Mercado Libre Chile</title>
+  <meta name="description" content="Herramienta personal para analizar la tendencia de ventas de productos electrónicos en Mercado Libre Chile, con datos agregados y públicos.">
+  <style>
+    :root {
+      --fondo: #0f1f17;
+      --panel: #162b20;
+      --texto: #f3f1e7;
+      --suave: #b9c4bc;
+      --acento: #4ade80;
+      --borde: #27402f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+    header, section { max-width: 920px; margin: 0 auto; padding: 48px 24px; }
+    header { padding-bottom: 16px; }
+    .etiqueta {
+      display: inline-block;
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--acento);
+      border: 1px solid var(--acento);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 16px; }
+    h2 { font-size: 24px; margin: 0 0 16px; }
+    p { margin: 0 0 14px; color: var(--suave); }
+    .lead { font-size: 18px; color: var(--texto); }
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .tarjeta {
+      background: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .tarjeta h3 { margin: 0 0 8px; font-size: 17px; color: var(--texto); }
+    .tarjeta p { margin: 0; font-size: 15px; }
+    ol.pasos { padding-left: 20px; color: var(--suave); }
+    ol.pasos li { margin-bottom: 10px; }
+    .nota {
+      border-left: 3px solid var(--acento);
+      padding: 12px 16px;
+      background: var(--panel);
+      border-radius: 8px;
+      color: var(--suave);
+      font-size: 15px;
+    }
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px;
+      font-size: 14px;
+      color: var(--suave);
+      border-top: 1px solid var(--borde);
+    }
+    code {
+      background: var(--panel);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="etiqueta">Herramienta personal · En desarrollo</span>
+    <h1>Análisis de nicho en Mercado Libre Chile</h1>
+    <p class="lead">Una herramienta para seguir la tendencia de ventas de productos electrónicos en Mercado Libre, usando solo datos públicos y agregados de cada publicación.</p>
+  </header>
+
+  <section>
+    <h2>Qué hace</h2>
+    <div class="grid">
+      <div class="tarjeta">
+        <h3>Captura diaria</h3>
+        <p>Guarda cada día el contador de vendidos, el precio, la disponibilidad y el tipo de envío de las publicaciones de un nicho.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Velocidad de venta</h3>
+        <p>La diferencia del contador entre dos días muestra cuántas unidades se vendieron en ese periodo, por producto y por nicho.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Tendencia y competencia</h3>
+        <p>Cruza las ventas con la demanda de búsqueda y muestra cuántas publicaciones compiten en cada nicho y a qué precio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Qué datos usa</h2>
+    <p>Solo información pública de cada publicación: identificador, categoría, título, precio, contador de vendidos, cantidad disponible y tipo de envío.</p>
+    <div class="nota">
+      No guarda datos personales de compradores ni de vendedores, ni información de cuentas. Las consultas se hacen con la API oficial de Mercado Libre, respetando sus condiciones y sus límites de uso.
+    </div>
+  </section>
+
+  <section>
+    <h2>Cómo funciona</h2>
+    <ol class="pasos">
+      <li>Se elige un nicho, por ejemplo accesorios para consolas o cargadores.</li>
+      <li>Un proceso diario guarda una foto de las publicaciones del nicho con los campos anteriores.</li>
+      <li>Con varias fotos, se calcula la velocidad de venta y la evolución de precios.</li>
+      <li>Un tablero resume el nicho: ventas del periodo, precio mediano, número de publicaciones y tendencia.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Estado</h2>
+    <p>La herramienta está en desarrollo y se usa para investigación personal antes de decidir en qué nicho enfocar un negocio. Esta página describe su propósito y su funcionamiento; no ofrece servicios a terceros.</p>
+  </section>
+
+  <footer>
+    Proyecto personal de análisis de mercado. Mercado Libre es una marca de su titular; este proyecto no está afiliado ni respaldado por Mercado Libre.
+  </footer>
+
+</body>
+</html>
